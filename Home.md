@@ -1,0 +1,2 @@
+Welcome to the Project4_data wiki!
+What started out as a group project ended up being a single-person-project. Making the owner a millionaire in just 2 weeks, leaving the other team members behind in regret and despair.
